@@ -15,6 +15,7 @@ from .nsfw_list_nodes import (
     KPPBNSFWGroupActionList,
     KPPBNSFWPoseList,
 )
+from .huggingface_integration import HuggingFaceAPIError, HuggingFaceClient
 
 __all__ = [
     "NSFW_POSE_EXPANSIONS",
@@ -23,4 +24,6 @@ __all__ = [
     "KPPBNSFWActionList",
     "KPPBNSFWGroupActionList",
     "KPPBNSFWPoseList",
+    "HuggingFaceAPIError",
+    "HuggingFaceClient",
 ]
